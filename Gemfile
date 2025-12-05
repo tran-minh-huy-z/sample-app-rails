@@ -2,11 +2,13 @@ source "https://rubygems.org"
 git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
 gem "rails", "~> 7.1.3"
+gem 'bootstrap-sass', '~> 3.4.1'
 gem "puma", "~> 6.0"
 gem "jbuilder", "~> 2.11"
 gem "bootsnap", ">= 1.16.0", require: false
 gem "importmap-rails"
 gem 'slim-rails'
+gem 'sprockets-rails'
 
 group :development, :test do
   gem "sqlite3", "~> 1.6"
