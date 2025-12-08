@@ -8,8 +8,10 @@ gem "puma", "~> 6.0"
 gem "jbuilder", "~> 2.11"
 gem "bootsnap", ">= 1.16.0", require: false
 gem "importmap-rails"
+gem "turbo-rails"
 gem 'slim-rails'
 gem 'sprockets-rails'
+gem 'stimulus-rails'
 
 group :development, :test do
   gem "sqlite3", "~> 1.6"
