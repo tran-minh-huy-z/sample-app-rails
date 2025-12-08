@@ -3,6 +3,9 @@ git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
 gem "rails", "~> 7.1.3"
 gem "bcrypt", "~> 3.1.13"
+gem "faker", "~> 2.20"
+gem 'will_paginate', '~> 3.3.0'
+gem 'bootstrap-will_paginate', '~> 1.0.0'
 gem 'bootstrap-sass', '~> 3.4.1'
 gem "puma", "~> 6.0"
 gem "jbuilder", "~> 2.11"
