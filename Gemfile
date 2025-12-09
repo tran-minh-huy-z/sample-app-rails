@@ -15,6 +15,7 @@ gem "turbo-rails"
 gem 'slim-rails'
 gem 'sprockets-rails'
 gem 'stimulus-rails'
+gem 'pry-rails', '~> 0.3.9'
 
 group :development, :test do
   gem "sqlite3", "~> 1.6"

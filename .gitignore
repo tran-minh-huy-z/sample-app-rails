@@ -35,3 +35,7 @@
 
 # Ignore db test files.
 db/test.*
+
+/config/credentials.yml.enc
+
+/config/master.key
