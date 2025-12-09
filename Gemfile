@@ -18,7 +18,7 @@ gem 'stimulus-rails'
 gem 'pry-rails', '~> 0.3.9'
 
 group :development, :test do
-  gem "sqlite3", "~> 1.6"
+  gem "sqlite3", "~> 2.8"
   gem "debug", platforms: %i[mri] 
 end
 
