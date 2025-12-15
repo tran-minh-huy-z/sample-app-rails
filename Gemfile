@@ -34,7 +34,7 @@ group :test do
   gem "selenium-webdriver", "~> 4.0"
   gem "webdrivers"
   gem "rails-controller-testing"
-  gem "minitest", "~> 5.20"
+  gem "minitest", "~> 5.27"
   gem "minitest-reporters", "~> 1.6"
   gem "guard", "~> 2.18"
   gem "guard-minitest", "~> 2.4.6"
