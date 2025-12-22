@@ -31,7 +31,7 @@ end
 
 group :test do
   gem "capybara", "~> 3.39"
-  gem "selenium-webdriver", "~> 4.0"
+  gem "selenium-webdriver", "~> 4.39"
   gem "webdrivers"
   gem "rails-controller-testing"
   gem "minitest", "~> 5.20"
