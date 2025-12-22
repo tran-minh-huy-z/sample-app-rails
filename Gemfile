@@ -1,7 +1,7 @@
 source "https://rubygems.org"
 git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
-gem "rails", "~> 7.1.3"
+gem "rails", "~> 8.1.1"
 gem 'image_processing', '~> 1.2'
 gem 'mini_magick', '~> 4.11'
 gem 'active_storage_validations', '~> 0.9.5'
