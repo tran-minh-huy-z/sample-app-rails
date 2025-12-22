@@ -6,7 +6,7 @@ gem 'image_processing', '~> 1.2'
 gem 'mini_magick', '~> 4.11'
 gem 'active_storage_validations', '~> 0.9.5'
 gem "bcrypt", "~> 3.1.13"
-gem "faker", "~> 2.20"
+gem "faker", "~> 3.5"
 gem 'will_paginate', '~> 3.3.0'
 gem 'bootstrap-will_paginate', '~> 1.0.0'
 gem 'bootstrap-sass', '~> 3.4.1'
